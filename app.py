@@ -9,7 +9,7 @@ def load_model():
 
 model = load_model()
 
-# ================== Параметры интерфейса (как в исходном датасете) ==================
+# ================== Параметры интерфейса ==================
 GENDERS = ['Male', 'Female']
 LOYALTY = ['No', 'Yes']
 PRODUCTS = ['Smartphone', 'Tablet', 'Laptop', 'Smartwatch', 'Headphones']
